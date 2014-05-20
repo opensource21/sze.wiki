@@ -1,0 +1,1 @@
+Das Datenmodell ist in folgendem Diagramm dargestellt. Fett gedruckte Spalten sind Pflichtfelder. Id und Version sind rein technischer Natur. ![Datenmodell im Detail](sze_datenmodell_detail_clean.gif)
