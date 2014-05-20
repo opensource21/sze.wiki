@@ -1,4 +1,4 @@
-Willkommen auf den Seiten vom **S** chul-**Z** eugnis-**E** rsteller (sze). SZE ist ein webbasiertes Programm zum Erstellen von Schulzeugnissen. Aktuell geht es dabei vor allem um Zeugnisse einer Gesamtschule für die 1. bis 10. Klasse. Aber prinzipiell sind auch andere Zeugnisse leicht abbildbar. Bei den Berichtszeugnisse gibt es zur Zeit nur eine Grundfunktionalität zur Erstellung von individualisierten Formularen. Dies ist etwas für die nächste Ausbaustufe. Für eine detailierte Betrachtung siehe [FeatureListe](FeatureListe). 
+Willkommen auf den Seiten vom <b>S</b>chul-<b>Z</b>eugnis-<b>E</b>rsteller (sze). SZE ist ein webbasiertes Programm zum Erstellen von Schulzeugnissen. Aktuell geht es dabei vor allem um Zeugnisse einer Gesamtschule für die 1. bis 10. Klasse. Aber prinzipiell sind auch andere Zeugnisse leicht abbildbar. Bei den Berichtszeugnisse gibt es zur Zeit nur eine Grundfunktionalität zur Erstellung von individualisierten Formularen. Dies ist etwas für die nächste Ausbaustufe. Für eine detailierte Betrachtung siehe [FeatureListe](FeatureListe). 
 
 Wie funktioniert das ganze? SZE wird auf einem Application-Server, i. A. Tomcat installiert. Es kann dann über einen Browser (getestet mit [Firefox](http://www.mozilla-europe.org/de/firefox/)) bedient werden. Das Programm unterscheidet 4 Rollen: 
 
@@ -14,6 +14,8 @@ Klingt interessant will ich haben, was muss ich tun? Ich plane eine Demoversion 
 Initial gibt es hier im Wiki ein [SzeHandbuch](SzeHandbuch). 
 
 Wer mehr an den technischen Details interessiert ist, [hier](http://sourceforge.net/projects/sze/) geht es zur entsprechenden Seite. 
+
+***
 
 Zu guter Letzt gilt es einigen zu Danken: 
 
