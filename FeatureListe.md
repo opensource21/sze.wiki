@@ -19,7 +19,7 @@ Anbei eine Liste der Möglichkeiten. Sie können es gerne mit anderen Programmen
 
 Ich habe mal Alternativen gesammelt, da ich finde das diese schwer zu finden sind. Die Beurteilungen sind allerdings **sehr** oberflächlich. 
 
-  * FuxMedia entwickelt auch ein Zeugnisprogramm. Was ich bei einem kurzen Blick auf die Homepage vermisse, sind 
+  * FuxMedia entwickelt auch ein Zeugnisprogramm, als Teil einer ganzen Verwaltungssoftware. Was ich bei einem kurzen Blick auf die Homepage vermisse, sind 
     * Anpassung der Formular 
     * Datenschutz! 
     * Wie werden die Zeugnisdaten zusammengeführt? 
@@ -27,6 +27,9 @@ Ich habe mal Alternativen gesammelt, da ich finde das diese schwer zu finden sin
   * Rorig-Software mit RGS Schulzeugnis ein sehr leistungsstarkes Produkt, allerdings sind die Möglichkeiten der Formulargestaltung eingeschränkter. Hier Dinge die ich vermisse: 
     * Wenn das Programm in Ausnahmesituation an seine Grenzen kommt, kann man nicht mehr eingreifen. 
     * Wie werden die Zeugnisdaten zusammengeführt, wenn mehrere Lehrer eine Klasse bearbeiten? 
+  * Die Grundschulsoftware Jansen hat in NRW wohl eine hohe Verbreitung. Eines der wenigen Programme die tabellarische Grundschulzeugnisse ermöglicht.
+     * Datenschutz ist fraglich
+     * Bei Tabellenzeugnissen kann man die Texte wohl beliebig anpassen, das widerspricht der Idee von Formularen.
   * Die Medienwerkstatt hat mit Schulberichte,de auch eine interessante Lösung anzubieten, die aber mehr ein guter Textbaustein-Manager zu sein scheint. 
   * Mit Ze-MaX existiert eine Sammlung von Excel-Dateien, die wohl auch miteinander kooperieren. Ich persönlich halte Excel als Plattform für Zeugnisse als nur bedingt geeignet. An der Pilot-Schule hätte Excel auch vom Leistungsumfang nicht gereicht. Der Ansatz geht aber weiter, da dort auch Klassenarbeiten mit bearbeitet werden können. 
   * Die GEW von Berlin bietet für Berlin auch eine Lösung an. Was das Programm so kann habe ich nicht herausbekommen. Aber die [Preise](http://www.gew-berlin.de/4681.htm) sind interessant. 
