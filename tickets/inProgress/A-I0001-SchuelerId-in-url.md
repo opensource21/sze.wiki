@@ -7,3 +7,10 @@ net.sf.sze.frontend.zeugnis.ZeugnisController.showZeugnis(Long, Long, Model, Red
 ## Grund
 Damit hätte man immer den Schüler und kann dann leichter den Vor- und Nachgänger ermitteln.
 
+## Analyse
+Die URL wird aufgerufen nach der Auswahl eines Wertes in der ComboBox. Dies Information
+kann aber nur per JS in die URL. Bislang geht die Anwendung auch ohne JS, daher
+muss die alte URL bleiben.
+Die Alternative jedesmal ein Redirect zu machen, finde ich unschöner als
+die URLs.
+
