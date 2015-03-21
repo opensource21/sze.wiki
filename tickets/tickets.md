@@ -4,7 +4,8 @@
  * [B I0002-Robustheit gegen Suffix-Änderungen](B-I0002-Robustheit-gegen-suffix-aenderungen)
 
 ## currentSprint
- * [](*)
+ * [A 0002 Vor und zurück bei der BU-Eingabe](A-0001-VorUndZurueckBeiBuEingabe)
+ * [A 0002 Vor und zurück bei der AV/SV-Eingabe](A-0002-VorUndZurueckBeiAvSvEingabe)
 
 ## inProgress
  * [](*)
