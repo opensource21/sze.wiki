@@ -4,6 +4,12 @@ cd `dirname $0`
 SCRIPT_DIR=`pwd`
 TARGET=$SCRIPT_DIR/tickets.md
 echo "# Tickets SZE" > $TARGET
+echo "Es gibt folgende zeitlichen Zuordnungen:"  >> $TARGET
+echo "" >> $TARGET
+echo "- backlog: Alles was irgendwann mal gemacht werden soll"  >> $TARGET
+echo "- currentSpring: Alles was aktuell geplant ist"  >> $TARGET
+echo "- inProgress: Woran gerade gearbeitet wird."  >> $TARGET
+echo "- ready: Alles was fertig ist oder abgelehnt wurde."  >> $TARGET
 for verz in backlog currentSprint inProgress ready; do
   echo >> $TARGET
   echo "## $verz" >> $TARGET

@@ -1,4 +1,6 @@
-# Umgang mit leeren Texten.
+# A I0003 Platzhalter und leere Felder
+
+## Umgang mit leeren Texten.
 Nicht immer kann eine Information geliefert werden. Der Standardplatzhalter
 für nicht zu liefernde Information ist `/`. Allerdings verwenden nicht alle
 Felder einen Platzhalter. Die Unterscheidung ist im Folgenden aufgelistet und

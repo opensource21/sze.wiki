@@ -1,5 +1,6 @@
 # INFOS
 
+## Report
 - [JOD-Reports](http://jodreports.sourceforge.net/?q=jooreports)
 - Unter der GPL gibt es auch [jopendocument](http://www.jopendocument.org) evtl ist es noch
   besser. Oder Kommerziell http://www.docmosis.com/features#docmosis-examples
@@ -21,3 +22,6 @@
   https://github.com/opensagres/xdocreport/wiki/DFDOM-ConverterPDF-ViaI-Text#limitations.
   -> Keine Tab-Unterstützung. Tabellen haben nur eine Linienart :-(
 
+## Sonstiges
+- Werbung auf http://www.lehrer-online.de und bei timetable/fet
+- http://www.languagetool.org zur Sprachprüfung
