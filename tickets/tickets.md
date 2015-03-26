@@ -7,7 +7,6 @@ Es gibt folgende zeitlichen Zuordnungen:
 - ready: Alles was fertig ist oder abgelehnt wurde.
 
 ## backlog
- * [B I0002-Robustheit gegen Suffix-Änderungen](B-I0002-Robustheit-gegen-suffix-aenderungen)
  * [A I0003 Platzhalter und leere Felder](B-I0003-Platzhalter-Und-Leere-Felder)
  * [B I0007 Anzeige des letzten Note](B-I0007-Anzeige-letzte-Note)
  * [C I0004 Auswahl moeglicher Templates](C-I0004--Auswahl-Moeglicher-Templates)
@@ -25,4 +24,5 @@ Es gibt folgende zeitlichen Zuordnungen:
  * [A 0002 Vor und zurück bei der BU-Eingabe](A-0001-VorUndZurueckBeiBuEingabe)
  * [A 0002 Vor und zurück bei der AV/SV-Eingabe](A-0002-VorUndZurueckBeiAvSvEingabe)
  * [A I0001 Schueler als Teil der URL](A-I0001-SchuelerId-in-url)
+ * [B I0002-Robustheit gegen Suffix-Änderungen](B-I0002-Robustheit-gegen-suffix-aenderungen)
  * [Dinge die schon unter Grails mal gemacht wurden als Archiv.](C-I0000-Gesammelter-Alter-Kram)
