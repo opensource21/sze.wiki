@@ -7,6 +7,7 @@ Es gibt folgende zeitlichen Zuordnungen:
 - ready: Alles was fertig ist oder abgelehnt wurde.
 
 ## backlog
+ * [B 0004 Umgang mit gelöschten Schülern beim Gesamtdokument](B-0004-Umgang-mit-geloeschten-Schuelern-beim-Gesamtdokument)
  * [A I0003 Platzhalter und leere Felder](B-I0003-Platzhalter-Und-Leere-Felder)
  * [B I0007 Anzeige des letzten Note](B-I0007-Anzeige-letzte-Note)
  * [C I0004 Auswahl moeglicher Templates](C-I0004--Auswahl-Moeglicher-Templates)
