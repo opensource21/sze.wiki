@@ -1,4 +1,4 @@
-# A I0003 Platzhalter und leere Felder
+# B I0003 Platzhalter und leere Felder
 
 ## Umgang mit leeren Texten.
 Nicht immer kann eine Information geliefert werden. Der Standardplatzhalter
