@@ -16,6 +16,7 @@ Adressräume konfigurieren muss.
 Daher wird der einfachere Weg gewählt und nur geschaut, ob die Anfrage via SSL
 reinkommt.
 
-Sollte der Zugriff Remote erfolgen wird das Recht `print:remote` gefordert.
+Sollte der Zugriff Remote erfolgen wird das Recht `print:remoteOne` bzw.
+`print:remoteAll` gefordert.
 Ist diese nicht vorhanden, wird dies in einer Meldung angezeigt und das
 Dokument wird nicht ausgeliefert, es ist aber erstellt.

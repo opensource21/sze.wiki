@@ -24,6 +24,7 @@ Es gibt folgende zeitlichen Zuordnungen:
  * [A 0002 Vor und zurück bei der BU-Eingabe](A-0001-VorUndZurueckBeiBuEingabe)
  * [A 0002 Vor und zurück bei der AV/SV-Eingabe](A-0002-VorUndZurueckBeiAvSvEingabe)
  * [A I0001 Schueler als Teil der URL](A-I0001-SchuelerId-in-url)
+ * [B PDF Download bei Zugriff von außen verhindern](B-0008-PDF-Download-von-aussen-einschraenken)
  * [B I0002-Robustheit gegen Suffix-Änderungen](B-I0002-Robustheit-gegen-suffix-aenderungen)
  * [B I0007 Anzeige des letzten Note](B-I0007-Anzeige-letzte-Note)
  * [Dinge die schon unter Grails mal gemacht wurden als Archiv.](C-I0000-Gesammelter-Alter-Kram)
