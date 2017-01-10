@@ -9,6 +9,8 @@ Es gibt folgende zeitlichen Zuordnungen:
 ## backlog
  * [B 0004 Umgang mit gelöschten Schülern beim Gesamtdokument](B-0004-Umgang-mit-geloeschten-Schuelern-beim-Gesamtdokument)
  * [B I0003 Platzhalter und leere Felder](B-I0003-Platzhalter-Und-Leere-Felder)
+ * [Update Shiro](B-I0009-Upgrade-Shiro)
+ * [I0010-Upgrade-Spring-Boot-1.4](B-I0010-Upgrade-Spring-Boot-1.4)
  * [D I0005 Pruefung auf genau 2 WP Noten](D-I0005-Pruefung-auf-genau-2-WP-Noten)
  * [D I0006 Anzeige fehlende Eingaben](D-I0006-Anzeige-fehlende-Eingaben)
 
