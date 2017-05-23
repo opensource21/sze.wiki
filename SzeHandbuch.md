@@ -5,3 +5,4 @@ Dieses Handbuch ist zu nächst einmal vor allem mehr eine Stichwortsammlung.
   * [Reproduzierbarkeit](ZeugnisReproduzierbarkeit) alter Zeugnisse 
   * [Datenmodell](SzeDatenmodell)
   * [Manuelle Eingriffsmöglichkeiten](ManuellKorrekturen)
+  * [Benutzer und Rechte](BenutzerVerwaltung)
