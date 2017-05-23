@@ -28,10 +28,10 @@ Nachfolgend eine Beispiel-Konfiguration
 ## Rechte
 Folgende Rechte können vergeben werden:
 
-- zeugnis:* : Alles was man benötigt um Zeugnisse anzulegen
-- admin:*   : Komplexe admin-Vorgänge für jemand der sich wirklich auskennt.
-- config:*  : Alles was man braucht um die Zeugnisse zu konfigurieren, Schüler anzulegen etc.
-- print:remoteOne, print:remoteAll: Erlaubt auch bei Remote-Benutzung das Zeugnis für einen oder für eine Klasse herunterzuladen.
-- bewertung:seeLastNote : Benutzer mit diesem Recht können die Note vom Vorjahr bei der Eingabe sehen.
+- __zeugnis:*__ : Alles was man benötigt um Zeugnisse anzulegen
+- __admin:*__   : Komplexe admin-Vorgänge für jemand der sich wirklich auskennt.
+- __config:*__  : Alles was man braucht um die Zeugnisse zu konfigurieren, Schüler anzulegen etc.
+- __print:remoteOne__, __print:remoteAll__: Erlaubt auch bei Remote-Benutzung das Zeugnis für einen oder für eine Klasse herunterzuladen.
+- __bewertung:seeLastNote__ : Benutzer mit diesem Recht können die Note vom Vorjahr bei der Eingabe sehen.
 
-Die Rechte-Prüfung erfolgt über die URL bzw teilweise auch in den Templates.
+Die Rechte-Prüfung erfolgt über die URL bzw. teilweise auch in den Templates.
