@@ -6,10 +6,11 @@ Die Lehrer werden dabei übers LDAP authentifiziert. Hierzu müssen in der
 Damit den Lehrern auch noch eine Rolle zugeordnet werden kann, müssen diese in der
 durch die Property `shiro.userAndRole=classpath:userAndRoles.ini` definierte 
 Datei eingetragen sein. Zusammen mit einem kaputten Hash, z.B. _$ldap$ldap$ldap=_.
-Das ganze wird gefolgt von der Rolle.
+Das ganze wird gefolgt von der Rolle. Theoretisch könnte man auch die Rollen im LDAP verwalten,
+hier findet man aber leider nicht immer einen so geordneten Stand wie man sich das wünscht.
 
-Zusätzlich kann man auch _lokale_ Benutzer anlegen. Die benötigen, dann natürlich 
-ein echtes Passwort. Dieses wird erzeugt mit 
+Ein weiterer Vorteil der Datei ist, dass man zusätzlich _lokale_ Benutzer anlegen kann. 
+Die benötigen, dann natürlich ein echtes Passwort. Dieses wird erzeugt mit 
 [Shiro command line hasher](https://shiro.apache.org/command-line-hasher.html) ([download](http://repo1.maven.org/maven2/org/apache/shiro/tools/shiro-tools-hasher/1.3.2/shiro-tools-hasher-1.3.2-cli.jar)).
 
 Nachfolgend eine Beispiel-Konfiguration
@@ -35,3 +36,48 @@ Folgende Rechte können vergeben werden:
 - __bewertung:seeLastNote__ : Benutzer mit diesem Recht können die Note vom Vorjahr bei der Eingabe sehen.
 
 Die Rechte-Prüfung erfolgt über die URL bzw. teilweise auch in den Templates.
+
+## Skript zum erstellen einer userAndRoles.ini
+Nachfolgendes Skript sichert die ersten 11 Zeilen von der alten Datei und erstellt den Rest mit ldapsearch
+
+    #!/bin/bash
+    CONFIG_PATH="<pfad zur konfiguration"
+    INI="userAndRoles.ini"
+    
+    TMP_INI=/tmp/$INI
+    ORG_INI=$CONFIG_PATH/$INI
+    DIFF=/tmp/diff
+    
+    IGNORE="MustermannIgnore"
+    CONFIG_USER="MustermanConfig"
+    ROLES="LEHRER"
+    
+    head -n11 $ORG_INI > $TMP_INI
+    
+    ldapsearch -x  -y .ldappasswd -H ldap://<ip-adresse>:389 -b "ou=Lehrer,dc=SZE,dc=loc"  '(&(objectClass=user))' sAMAccountName |\
+    grep -B2  sAMA |grep -v '\-\-' |  grep -v dn|sed 's/sAMAccountName: \(.*\)/\1/g'| \
+    while read lehrer ; do
+       if [[ $lehrer =~ ^#.* ]]; then
+          echo $lehrer >> $TMP_INI;
+       else 
+          if [[ ! $IGNORE =~ $lehrer ]]; then
+            if [[ $CONFIG_USER =~ $lehrer ]]; then
+              roles="$ROLES,CONFIGURATOR"
+            else 
+              roles=$ROLES
+            fi
+            echo ${lehrer}'=$ldap$ldap$ldap=,'$roles >> $TMP_INI
+          fi
+       fi
+    done
+    diff $TMP_INI $ORG_INI > $DIFF
+    if [[ -s $DIFF ]]; then
+        #mail
+        mail -s "Neue Lehrer" admin@wichtig.de < $DIFF
+        #cat $DIFF 
+        mv $ORG_INI $ORG_INI.bak
+        mv $TMP_INI $ORG_INI
+        chown sze.lehrer $ORG_INI
+        chmod 600 $ORG_INI
+        /<pfade zum init.skript>/init.sh restart
+    fi
