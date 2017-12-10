@@ -9,8 +9,6 @@ Es gibt folgende zeitlichen Zuordnungen:
 ## backlog
  * [B 0004 Umgang mit gelöschten Schülern beim Gesamtdokument](B-0004-Umgang-mit-geloeschten-Schuelern-beim-Gesamtdokument)
  * [B I0003 Platzhalter und leere Felder](B-I0003-Platzhalter-Und-Leere-Felder)
- * [Update Shiro](B-I0009-Upgrade-Shiro)
- * [I0010-Upgrade-Spring-Boot-1.4](B-I0010-Upgrade-Spring-Boot-1.4)
  * [D I0005 Pruefung auf genau 2 WP Noten](D-I0005-Pruefung-auf-genau-2-WP-Noten)
  * [D I0006 Anzeige fehlende Eingaben](D-I0006-Anzeige-fehlende-Eingaben)
 
@@ -27,6 +25,8 @@ Es gibt folgende zeitlichen Zuordnungen:
  * [B PDF Download bei Zugriff von außen verhindern](B-0008-PDF-Download-von-aussen-einschraenken)
  * [B I0002-Robustheit gegen Suffix-Änderungen](B-I0002-Robustheit-gegen-suffix-aenderungen)
  * [B I0007 Anzeige des letzten Note](B-I0007-Anzeige-letzte-Note)
+ * [Update Shiro](B-I0009-Upgrade-Shiro)
+ * [I0010-Upgrade-Spring-Boot-1.4](B-I0010-Upgrade-Spring-Boot-1.4)
  * [Dinge die schon unter Grails mal gemacht wurden als Archiv.](C-I0000-Gesammelter-Alter-Kram)
  * [C I0004 Auswahl moeglicher Templates](C-I0004--Auswahl-Moeglicher-Templates)
  * [C I0004 OO korrekt starten](C-I0004-OO-Korrekt-Starten)

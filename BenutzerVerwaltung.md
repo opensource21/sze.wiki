@@ -67,6 +67,8 @@ Nachfolgendes Skript sichert die ersten 11 Zeilen von der alten Datei und erstel
               roles=$ROLES
             fi
             echo ${lehrer}'=$ldap$ldap$ldap=,'$roles >> $TMP_INI
+            # Alles kleingeschrieben noch mal zusätzlich.
+            echo ${lehrer,,}'=$ldap$ldap$ldap=,'$roles >> $TMP_INI
           fi
        fi
     done
