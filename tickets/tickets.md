@@ -11,6 +11,7 @@ Es gibt folgende zeitlichen Zuordnungen:
  * [B I0003 Platzhalter und leere Felder](B-I0003-Platzhalter-Und-Leere-Felder)
  * [D I0005 Pruefung auf genau 2 WP Noten](D-I0005-Pruefung-auf-genau-2-WP-Noten)
  * [D I0006 Anzeige fehlende Eingaben](D-I0006-Anzeige-fehlende-Eingaben)
+ * [D I0011 Update auf Spring Boot 2.0](D-I0011-Update-Spring-Boot-20)
 
 ## currentSprint
  * [](*)
