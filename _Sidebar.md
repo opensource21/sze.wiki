@@ -1,6 +1,7 @@
 [Home](Home)
 * [Feature-Liste](FeatureListe)
 * [Handbuch](SzeHandbuch)
+   * [Konfigurationsbereich](HowToKonfiguration)
    * [Umgang mit OpenOffice-Vorlagen](HowToOpenOfficeVorlage)
    * [Reproduzierbarkeit der Zeugnisse](ZeugnisReproduzierbarkeit)
    * [Datenmodell](SzeDatenmodell)
