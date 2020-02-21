@@ -33,3 +33,5 @@ Ich habe mal Alternativen gesammelt, da ich finde das diese schwer zu finden sin
   * Die Medienwerkstatt hat mit Schulberichte,de auch eine interessante Lösung anzubieten, die aber mehr ein guter Textbaustein-Manager zu sein scheint. 
   * Mit Ze-MaX existiert eine Sammlung von Excel-Dateien, die wohl auch miteinander kooperieren. Ich persönlich halte Excel als Plattform für Zeugnisse als nur bedingt geeignet. An der Pilot-Schule hätte Excel auch vom Leistungsumfang nicht gereicht. Der Ansatz geht aber weiter, da dort auch Klassenarbeiten mit bearbeitet werden können. 
   * Die GEW von Berlin bietet für Berlin auch eine Lösung an. Was das Programm so kann habe ich nicht herausbekommen. Aber die [Preise](http://www.gew-berlin.de/4681.htm) sind interessant. 
+  * Für Lehrer in NRW die die SCHILD-Software an Ihrer Schule nutzen und die _direkten Zugriff auf die Datenbank_ haben gibt es neu und als App für alle gängigen Betriebssysteme: https://github.com/schild-report/schild.report
+alt und serverbasiert: https://github.com/hmt/sahib. Es ist allerdings nur ein komfortableres Reporting. Die Eingabe bleibt wie gehabt.
