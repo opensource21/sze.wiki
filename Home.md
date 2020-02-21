@@ -9,7 +9,7 @@ Wie funktioniert das ganze? SZE wird auf einem Application-Server, i. A. Tomcat 
 
 Das eigentliche Zeugnis-Layout wird in [OpenOffice.org](http://de.openoffice.org/) festgelegt, es wird aufgebaut auf [JodReport](http://jodreports.sourceforge.net). 
 
-Klingt interessant will ich haben, was muss ich tun? Ich plane eine Demoversion zum Download zu bauen, aber das ist noch in Arbeit. Alternativ kann man sich die Sourcen herunterladen und die Anwendung bauen. Insgesamt hängt alles davon ab, wie der Bedarf ist. Aktuell ist das Programm in einer [Schule](http://www.fsn-buchholz.de/) im Einsatz, da lohnt es sich nicht in die Dokumentation zu investieren. Ich selber mache diese Arbeit ehrenamtlich aber nicht umsonst, die Software ist Opensource aber nicht kostenlos, sprich wenn Sie Veränderungen haben wollen oder eine Erläuterung wie alles zu bedienen ist, müssen Sie dafür bezahlen. Ich denke aber, dass Sie da immer noch sehr günstig bei wegkommen. Super wäre es natürlich wenn jemand sich findet der mitarbeitet und hilft. 
+Klingt interessant will ich haben, was muss ich tun? Ich plane eine Demoversion zum Download zu bauen, aber das ist noch in Arbeit. Alternativ kann man sich die Sourcen herunterladen und die Anwendung bauen. Insgesamt hängt alles davon ab, wie der Bedarf ist. Das Programm war in einer [Schule](http://www.csn-buchholz.de/) im Einsatz, da lohnt es sich nicht in die Dokumentation zu investieren. Ich komme aktuell leider nicht mehr dazu die Arbeit aktiv weiter zuführen, weise aber gerne jemanden ein. 
 
 Initial gibt es hier im Wiki ein [SzeHandbuch](SzeHandbuch). 
 
